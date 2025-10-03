@@ -3,7 +3,11 @@ nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    
 }
 body {
-    margin: 0;
+    margin: 0%;
+}
+.under {
+    margin: 9px 32px;
 }
