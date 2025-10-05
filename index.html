@@ -16,11 +16,11 @@
         <h2 id="mytitle"> ITF Simple Bank</h2>
         <h5 id="Doc">Welcome to my first HTML + CSS + JavaScript</h5>
         <img src="WTF.png" width="96" alt="WTF">
+        <textarea id="outputBox" readonly></textarea>
     </div>
     <hr>
     <h1 id="account overview"> Account overview</h1>
     <div class="under" style="display: grid; grid-template-columns: auto 1fr; gap: 10px;">
-
         <img src="Account-User-PNG-Photo.png"width="90" height="90" alt="Account img">
         <p><h3 id="acc information">Account information</h3></p>
         <p>Name: Teepada Chuenprempree</p> <br>
@@ -28,12 +28,41 @@
     </div>
     <div class="Balance Information">
         <h1 id="Balance"> <B>Balance Information</B> </h1>
-        Current Account <input type="number" id="myinput" value="0"> <br>
-        Balance :<br>
-        Current crash <input type="number" id="myinput" value="0"><br>
-        Balance:<br>
-        <button>change</button>
+        <img src="71200.png"width="90" height="90" alt="Business Bag"><br>
+    <div class="box">
+    <h3>Balance Information</h3>
+    <label>Current account balance:</label>
+    <input type="number" id="accountBalance" value="1000"><br>
+    <label>Current cash balance:</label>
+    <input type="number" id="cashBalance" value="1000"><br>
+    <button onclick="ChangeBalance()">Change</button>
+    <h3>Bank Operation</h3>
+    <img src="pngtree-flat-style-illustration-of-online-banking-and-internet-payment-transactions-png-image_4014672.png"width="90" height="90" alt="Bank Operation"><br>
+    <label for="operation">Operation:</label>
+    <select id="operation">
+    <option value="deposit">Deposit</option>
+    <option value="withdraw">Withdraw</option>
+    </select>
 
+    <label for="amount">Amount:</label>
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <button onclick="proceed()">Proceed</button>
+    <button onclick="resetBalances()">Reset</button>
+    </div>
+    <div class="Currency">
+    <h1>Financial Tools</h1>
+    <h3>Currency Converter</h3>
+    <img src="currency.png" width="90" height="90" alt="Currency"><br>
+    <label>input balance:</label>
+    <input type="number" id="accountBalance" value="0">
+    <label>output balance:</label>
+    <input type="number" id="cashBalance" value="0"> 
+    <select id="Currency Convert">
+    <option value="Dollar">USD</option>
+    <option value="Thai Bath">THB</option>
+    </select>
+    <button onclick="Convert()">Convert</button>
     </div>
     <script src="script.js"></script>
 </body>
